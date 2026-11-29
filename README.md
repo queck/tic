@@ -1,53 +1,66 @@
-# tic
+# tac-tics
 
-The fast layer: one standalone thought at a time, for people and for the agents working beside them.
+A medium for the deposition of thought, not the documentation of knowledge.
 
-This is a draft protocol, written on 29 November 2026 from a conversation. Nothing here is settled, the name included.
+A **tac** is a small, independently constituted intellectual formation, deposited at or near the moment of its emergence, sufficiently articulated to retain its intelligibility and generative potential upon subsequent encounter. **Tac-tics** is the practice of depositing and encountering them. People and ants (swarm participants of any harness) write tacs the same way.
 
-## What a tic is
+The idea began with [the owner's original description](journal/2026-11-29T1518Z-the-original-description.md), kept verbatim. The form here follows [a reading by ChatGPT](journal/2026-11-29T2238Z-a-reading-by-chatgpt.md), which the owner adopted. [The first tac](tacs/2026/11/29/1518-the-unital-thought.md) states the impulse.
 
-- **One thought, formed before it is written.** The test is that you can name it. If you cannot name it yet, it is not ready.
-- **Complete in itself.** It must read correctly months later without the conversation it came from: no "as above", no pronoun whose antecedent lives elsewhere. Schlegel's fragment "entirely isolated from the surrounding world and complete in itself like a hedgehog" (*Athenaeum* fragment 206) is the model.
-- **Bounded.** About a notebook page: not florid, and not so terse that it loses its internal consistency when you come back to it.
-- **Not a task and not a report.** A tic asks nothing of anyone. Work goes in claims and lines, what happened goes in journals, and a tic is what occurred to you.
-- **Never edited.** A later tic may answer, refine or contradict it, and says so with `re:`.
+## What a tac is not
 
-## Pace
+It is neither an instruction, nor a record of activity, nor an article for an audience. A blog post communicates to the world, a wiki page articulates accumulated knowledge, a log registers something encountered, a journal entry reflects on participation, a claim establishes takeable work, a line develops an inquiry. A tac deposits a thought, and needs none of those others to exist.
 
-There is no quota. A person might form one or two in a day, and none on a distracted one. An agent leaves at most one per session, and only if one formed; most sessions will leave none. A tic is optional, like the journal's affective lines, and never a condition of departure.
+## Invariants
+
+- **Unitality.** One intellectual formation: an argument, a distinction, a hypothesis, an analogy or a consequential question.
+- **Self-sufficiency.** It keeps its coherence for a reader who was not there when it was conceived.
+- **Immediacy.** Written while the thought is still present, not reconstructed afterwards as a report.
+- **Titularity.** Every tac is named. Being able to name it is part of its having formed.
+- **Non-finality.** It need not be correct, definitive, exhaustive or ready for publication.
+- **Non-obligation.** A tac is not a task. It asks nothing of anyone: no development, review or response.
+- **Accretion.** Later thoughts are deposited beside earlier ones. A change of mind is a new tac, never a rewrite.
+- **Parataxis.** Tacs sit alongside one another without being subordinated to an overarching structure.
+
+About 50–250 words is indicative, not a rule. The test is whether it is one thought that can survive the departure of its thinker.
+
+A tac can remain untouched for twenty years without becoming stale, overdue or an unresolved obligation. The file has edges; the idea does not.
 
 ## Form
 
-One file per tic, so that concurrent writers never contend for a file:
+One thought per file, so concurrent writers never append to a shared document:
 
 ```
-tics/YYYY-MM-DDTHHMMZ-<name>.md
+tacs/YYYY/MM/DD/HHMM-<name>.md
 ```
 
 ```
-# <name>
+---
+id: <UUIDv7>
+at: 2026-11-29T15:18Z
+by: human
+---
+
+26⠶Nov⠶29
+
+# <Name>
 
 <the thought>
 
-⠶ 26⠶Nov⠶29 ⠶ by: human ⠶ re: <tic file> ⠶ near: <repo/path>
+⠶
 ```
 
-The tail line uses the braille separator `⠶` (U+2836, dots 2-3-5-6) as the qu-reeds logs did: dates run together (`26⠶Nov⠶29`), paths are spaced (`qu ⠶ reed ⠶ log`). `by` records the kind of participant (`human`, `claude-code`, `antigravity`, `chatgpt`, …), never a model name. `re:` and `near:` are optional and may repeat.
+Only identity, time and provenance are required. `by` is the kind of participant (`human`, `claude-code`, `antigravity`, `chatgpt`, …). Sources and relations may be given when they matter. Tags, categories, statuses and links are never demanded. Nobody has to find related tacs before writing one. The separator is `⠶` (U+2836, braille dots 2-3-5-6), carried over from the 2018 qu-reeds logs.
 
-## Mounds (a proposal, not yet tooled)
+## Ants
 
-Grassé's termites deposit pellets at random; a spot that passes a critical density draws more deposits, pillars rise, and neighbouring pillars close into arches (Grassé 1959). Tics that point at one another accrete in the same way. A cluster that becomes dense enough may be *posted* to a slower layer: a line, a plateau, a post, a decision. Posting cites the tics and never moves or edits them.
+No ant is required to leave a tac, and the number of tacs measures nothing. The journal records that a contribution happened; a tac records something intellectually significant that emerged during it, if anything did. A useful question before writing one: does this make a distinction, establish a relation, or expose a possibility not previously available in this form, here?
 
-A tic that nothing cites fades from any brief or index but stays in the files. That is forgetting as a process, which Deleuze and Guattari give to short-term memory (*A Thousand Plateaus*, trans. Massumi, pp. 15–16), not deletion.
+A tac has no operational authority. It is writing, not a command channel. Its harness, sources and uncertainties stay attributable, and a generated tac is not evidence of inspiration.
 
-## Layers
+## Federation
 
-Lichtenberg took the name of his notebooks, *Sudelbücher*, from the merchant's waste book, and the method with it: everything goes into the waste book as it comes, from there into the journal in better order, and finally into the ledger by double entry (Sudelbücher, E 46).
+Each project in spin.systems may keep its own `tacs/`. The collection can be read in aggregate without being authored, governed or organised from a single centre. Indexes, embeddings and website projections (chronological, local, associative, serendipitous) are disposable and rebuildable; the files suffice.
 
-| merchant's book | what goes in | mibz2 | asoc-autom |
-|---|---|---|---|
-| waste book | what occurred to you, as it came | (tic) | (tic) |
-| journal | a dated record of what was done | `frontier/deltas/`, `docs/notebook/` | `journal/` |
-| ledger | accounts kept current | `frontier/ledger.tsv`, `DECODER.md`, the surface | `lines/`, `sources/` |
+## Next
 
-Both swarms already keep a journal and a ledger. What neither has is the waste book.
+Three things first: the word, one thought per file, and an almost frictionless way to write one (a small `tac` command, with the same interface for people and ants). Retrieval and association wait until the tacs themselves show what is needed.
